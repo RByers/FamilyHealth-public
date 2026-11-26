@@ -1,0 +1,9 @@
+##fileformat=VCFv4.2
+##reference=GRCh38
+##INFO=<ID=END,Number=1,Type=Integer,Description="End of block">
+##ALT=<ID=NON_REF,Description="any">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	S1
+chr19	44908600	.	A	<NON_REF>	.	PASS	END=44908683	GT:DP	0/0:30
+chr19	44908684	rs429358	T	C	50	PASS	.	GT:DP	0/1:31
+chr19	44908822	.	C	T	9	LowQual	.	GT:DP	1/1:4
+chr22	19963748	.	G	A	50	PASS	.	GT	./.

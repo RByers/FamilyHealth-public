@@ -1,0 +1,9 @@
+##fileformat=VCFv4.2
+##reference=GRCh38.p13
+##INFO=<ID=END,Number=1,Type=Integer,Description="End of block">
+##INFO=<ID=MinDP,Number=1,Type=Integer,Description="Min depth in block">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	S1
+10	94761800	.	A	.	.	PASS	END=94761999;MinDP=30	GT:DP	0/0:30
+10	94762000	.	A	.	.	PASS	END=94781858;MinDP=3	GT:DP	0/0:3
+10	94781859	rs4244285	G	A	225	PASS	DP=40	GT:PL:DP	0/1:255,0,255:40
+10	94781860	.	A	.	.	PASS	END=94852000;MinDP=28	GT:DP	0/0:28

@@ -1,0 +1,3 @@
+Species,Name,Type,Pathogenicity,Genome,RefSeq,Notes
+HRV-A,Rhinovirus A,Virus,Pathogenic,+ssRNA,,
+INFA,Influenza A virus,Virus,Pathogenic,-ssRNA,,

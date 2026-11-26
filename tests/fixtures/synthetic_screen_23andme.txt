@@ -1,0 +1,11 @@
+# Synthetic test data in 23andMe format. Not a real person.
+# We are using reference human assembly build 37 (also known as Annotation Release 104).
+# rsid	chromosome	position	genotype
+rs900000001	1	45018684	CT
+rs900000002	1	45012793	GG
+rs900000003	1	45018705	GG
+rs900000004	1	45012678	--
+i7000001	1	45010435	DI
+i7000002	1	45012695	DD
+rs900000005	1	99999	CT
+rs429358	19	45411941	CT

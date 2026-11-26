@@ -1,0 +1,4 @@
+Sample,Source,Date,Species,Type,PCR Assay,Melt ENT rc,Melt HRV ma,Melt HRV bo,Sequence,Sequenced,RefSeq,RefSeq Mismatches,RefSeq Identity,Closest,Closest Mismatches,Closest Identity,Location,Notes
+S10,Testperson,5/6/2025,HRV-A,HRV-A99,ENT rc,87.0,,,ACGT,"Q1-NB01
+Q2-NB02",X1,3,99.0%,Y1.1,1,99.5%,"May 2025, Nowhere",Synthetic typing note
+S12,Other,6/1/2025,INFA,,INFA ri,,,,,,,,,,,,,

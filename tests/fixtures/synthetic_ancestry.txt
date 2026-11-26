@@ -1,0 +1,8 @@
+#AncestryDNA raw data download
+#Data are on build 37.1 coordinates
+rsid	chromosome	position	allele1	allele2
+rs429358	19	45411941	T	C
+rs7412	19	45412079	C	C
+rs1799853	10	96702047	0	0
+rs5982868	23	2700157	A	A
+rs3928306	26	3308	T	T

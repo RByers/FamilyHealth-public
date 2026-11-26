@@ -1,0 +1,18 @@
+# Environment for the alphagenome skill (.agents/skills/alphagenome). Third-party code:
+# only ever run through that skill's ag.py, which jails it (SECURITY.md rule 3).
+#   micromamba create -y -f tools/alphagenome-env.yml                       # first time
+#   micromamba install -y -n fh-alphagenome -f tools/alphagenome-env.yml    # after editing
+name: fh-alphagenome
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14
+  - pip
+  - pip:
+      - "--only-binary=:all:"      # wheels only: no package build scripts run at install
+      - alphagenome==2.0.0         # scanned 2026-11-16 (PROVENANCE.md); re-scan before raising
+      - polars
+      - python-dotenv
+      - tabulate
+      - "pandas<3.0"
+      - pysam

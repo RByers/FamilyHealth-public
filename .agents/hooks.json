@@ -1,0 +1,11 @@
+{
+  "familyhealth": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 ../tools/fh.py agy-session-start",
+        "timeout": 15
+      }
+    ]
+  }
+}
